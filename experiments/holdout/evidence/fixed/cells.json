@@ -1,0 +1,716 @@
+[
+  {
+    "case": "H01",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 9,
+    "first": {
+      "input": "H02.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "-1/4"
+    }
+  },
+  {
+    "case": "H02",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 84,
+    "first": {
+      "input": "H04.n3c1_4.probe",
+      "step": 1,
+      "initial": "1",
+      "actual": "33/32"
+    }
+  },
+  {
+    "case": "H04",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 36,
+    "failures": 18,
+    "first": {
+      "input": "H04.n3c1_4.ones",
+      "step": 1,
+      "cell": 0,
+      "expected": "1",
+      "actual": "33/32"
+    }
+  },
+  {
+    "case": "H04",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 36,
+    "first": {
+      "input": "H05.n3c1_4.probe",
+      "step": 1,
+      "initial": "1",
+      "actual": "3/4"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 84,
+    "first": {
+      "input": "H05.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "0"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 9,
+    "first": {
+      "input": "H07.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "1/8"
+    }
+  },
+  {
+    "case": "H07",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 100,
+    "failures": 36,
+    "first": {
+      "input": "H08.n3c1_4.probe",
+      "step": 1,
+      "cell": 1,
+      "value": "-1/16"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 38,
+    "first": {
+      "input": "H08.n3c1_4.probe",
+      "step": 1,
+      "initial": "[0,1]",
+      "actual": "[-1/16,7/8]"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 4,
+    "first": {
+      "input": "H08.n5c1_4.block",
+      "step": 1,
+      "initial": "2",
+      "actual": "9/4"
+    }
+  },
+  {
+    "case": "H09",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 48,
+    "first": {
+      "input": "H09.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "5/32"
+    }
+  },
+  {
+    "case": "H09",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 36,
+    "first": {
+      "input": "H11.n3c1_4.probe",
+      "step": 1,
+      "initial": "1",
+      "actual": "3/4"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 84,
+    "first": {
+      "input": "H11.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "0"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 2,
+    "first": {
+      "input": "H11.n5c1_1.pulse1",
+      "step": 1,
+      "initial": "2",
+      "actual": "4"
+    }
+  },
+  {
+    "case": "H12",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  }
+]

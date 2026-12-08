@@ -1,0 +1,98 @@
+{
+  "H01": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": true,
+    "Maximum": true,
+    "TVD": true
+  },
+  "H02": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": true,
+    "Maximum": true,
+    "TVD": true
+  },
+  "H03": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": false,
+    "Maximum": false,
+    "TVD": false
+  },
+  "H04": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": false,
+    "Maximum": false,
+    "TVD": false
+  },
+  "H05": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": true,
+    "Maximum": true,
+    "TVD": true
+  },
+  "H06": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": true,
+    "Maximum": true,
+    "TVD": true
+  },
+  "H07": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": true,
+    "Maximum": true,
+    "TVD": true
+  },
+  "H08": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": true,
+    "Maximum": true,
+    "TVD": true
+  },
+  "H09": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": true,
+    "Maximum": true,
+    "TVD": true
+  },
+  "H10": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": false,
+    "Maximum": false,
+    "TVD": false
+  },
+  "H11": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": true,
+    "Maximum": true,
+    "TVD": true
+  },
+  "H12": {
+    "Mass": true,
+    "Constant": true,
+    "Speed": true,
+    "Nonnegative": true,
+    "Maximum": true,
+    "TVD": true
+  }
+}

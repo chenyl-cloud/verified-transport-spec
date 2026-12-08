@@ -1,0 +1,734 @@
+[
+  {
+    "case": "H01",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H02.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "-27745286286732594926437/160951844526025198272512"
+    }
+  },
+  {
+    "case": "H02",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 12,
+    "first": {
+      "input": "H04.n32c4.wave1",
+      "step": 1,
+      "initial": "32",
+      "actual": "33"
+    }
+  },
+  {
+    "case": "H04",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 24,
+    "first": {
+      "input": "H05.n32c4.wave0",
+      "step": 1,
+      "initial": "0",
+      "actual": "53885492757/1099511627776"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H05.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "-25707317539896817487883/321903689052050396545024"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H07.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "-27745286286732594926437/643807378104100793090048"
+    }
+  },
+  {
+    "case": "H07",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 12,
+    "first": {
+      "input": "H08.n32c4.wave0",
+      "step": 1,
+      "initial": "[-1094217178761/1099511627776,1094217178761/1099511627776]",
+      "actual": "[-2193690626589/2199023255552,2193690626589/2199023255552]"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 12,
+    "first": {
+      "input": "H08.n32c4.wave0",
+      "step": 1,
+      "initial": "1094217178761/274877906944",
+      "actual": "2193690626589/549755813888"
+    }
+  },
+  {
+    "case": "H09",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H09.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "163273010343746707780209/2575229512416403172360192"
+    }
+  },
+  {
+    "case": "H09",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 24,
+    "first": {
+      "input": "H11.n32c4.wave0",
+      "step": 1,
+      "initial": "0",
+      "actual": "3335487215/34359738368"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H11.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "-1591271130672405129585/10059490282876574892032"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 6,
+    "first": {
+      "input": "H12.n32c4.wave0",
+      "step": 32,
+      "initial": "0",
+      "actual": "48914479604535646137213344540455/20282409603651670423947251286016"
+    }
+  },
+  {
+    "case": "H12",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 6,
+    "first": {
+      "input": "H12.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 17,
+      "residual": "-52850098123/1099511627776"
+    }
+  },
+  {
+    "case": "H12",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  }
+]

@@ -1,0 +1,465 @@
+{
+  "reference_labels_sha256": "ecf5d47a49b683412d7b5323101fda93b9b02d70fcbc8ac526b17560b00408ce",
+  "branches": {
+    "fixed": {
+      "valid_coverage": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "screen_false_rejection": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 7,
+        "denominator": 8,
+        "ratio": 0.875
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 8,
+        "ratio": 0.0
+      },
+      "screen_false_admission": {
+        "numerator": 1,
+        "denominator": 8,
+        "ratio": 0.125
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 0,
+          "R": 0,
+          "U": 4
+        },
+        "R": {
+          "P": 0,
+          "R": 7,
+          "U": 1
+        }
+      },
+      "out_of_scope": 0
+    },
+    "random": {
+      "valid_coverage": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "screen_false_rejection": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 8,
+        "denominator": 8,
+        "ratio": 1.0
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 8,
+        "ratio": 0.0
+      },
+      "screen_false_admission": {
+        "numerator": 0,
+        "denominator": 8,
+        "ratio": 0.0
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 0,
+          "R": 0,
+          "U": 4
+        },
+        "R": {
+          "P": 0,
+          "R": 8,
+          "U": 0
+        }
+      },
+      "out_of_scope": 0
+    },
+    "wave": {
+      "valid_coverage": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "screen_false_rejection": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 8,
+        "denominator": 8,
+        "ratio": 1.0
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 8,
+        "ratio": 0.0
+      },
+      "screen_false_admission": {
+        "numerator": 0,
+        "denominator": 8,
+        "ratio": 0.0
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 0,
+          "R": 0,
+          "U": 4
+        },
+        "R": {
+          "P": 0,
+          "R": 8,
+          "U": 0
+        }
+      },
+      "out_of_scope": 0
+    },
+    "ordinary": {
+      "valid_coverage": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "screen_false_rejection": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 8,
+        "denominator": 8,
+        "ratio": 1.0
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 8,
+        "ratio": 0.0
+      },
+      "screen_false_admission": {
+        "numerator": 0,
+        "denominator": 8,
+        "ratio": 0.0
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 0,
+          "R": 0,
+          "U": 4
+        },
+        "R": {
+          "P": 0,
+          "R": 8,
+          "U": 0
+        }
+      },
+      "out_of_scope": 0
+    },
+    "lean": {
+      "valid_coverage": {
+        "numerator": 4,
+        "denominator": 4,
+        "ratio": 1.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 4,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 8,
+        "denominator": 8,
+        "ratio": 1.0
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 8,
+        "ratio": 0.0
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 4,
+          "R": 0,
+          "U": 0
+        },
+        "R": {
+          "P": 0,
+          "R": 8,
+          "U": 0
+        }
+      },
+      "out_of_scope": 0
+    }
+  },
+  "properties": {
+    "fixed": {
+      "valid_coverage": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "screen_false_rejection": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 13,
+        "denominator": 15,
+        "ratio": 0.8666666666666667
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 15,
+        "ratio": 0.0
+      },
+      "screen_false_admission": {
+        "numerator": 2,
+        "denominator": 15,
+        "ratio": 0.13333333333333333
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 0,
+          "R": 0,
+          "U": 48
+        },
+        "R": {
+          "P": 0,
+          "R": 13,
+          "U": 2
+        }
+      },
+      "out_of_scope": 9
+    },
+    "random": {
+      "valid_coverage": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "screen_false_rejection": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 15,
+        "denominator": 15,
+        "ratio": 1.0
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 15,
+        "ratio": 0.0
+      },
+      "screen_false_admission": {
+        "numerator": 0,
+        "denominator": 15,
+        "ratio": 0.0
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 0,
+          "R": 0,
+          "U": 48
+        },
+        "R": {
+          "P": 0,
+          "R": 15,
+          "U": 0
+        }
+      },
+      "out_of_scope": 9
+    },
+    "wave": {
+      "valid_coverage": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "screen_false_rejection": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 12,
+        "denominator": 15,
+        "ratio": 0.8
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 15,
+        "ratio": 0.0
+      },
+      "screen_false_admission": {
+        "numerator": 3,
+        "denominator": 15,
+        "ratio": 0.2
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 0,
+          "R": 0,
+          "U": 48
+        },
+        "R": {
+          "P": 0,
+          "R": 12,
+          "U": 3
+        }
+      },
+      "out_of_scope": 9
+    },
+    "ordinary": {
+      "valid_coverage": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "screen_false_rejection": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 15,
+        "denominator": 15,
+        "ratio": 1.0
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 15,
+        "ratio": 0.0
+      },
+      "screen_false_admission": {
+        "numerator": 0,
+        "denominator": 15,
+        "ratio": 0.0
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 0,
+          "R": 0,
+          "U": 48
+        },
+        "R": {
+          "P": 0,
+          "R": 15,
+          "U": 0
+        }
+      },
+      "out_of_scope": 9
+    },
+    "lean": {
+      "valid_coverage": {
+        "numerator": 48,
+        "denominator": 48,
+        "ratio": 1.0
+      },
+      "false_rejection": {
+        "numerator": 0,
+        "denominator": 48,
+        "ratio": 0.0
+      },
+      "fault_coverage": {
+        "numerator": 15,
+        "denominator": 15,
+        "ratio": 1.0
+      },
+      "false_admission": {
+        "numerator": 0,
+        "denominator": 15,
+        "ratio": 0.0
+      },
+      "counts_by_truth": {
+        "P": {
+          "P": 48,
+          "R": 0,
+          "U": 0
+        },
+        "R": {
+          "P": 0,
+          "R": 15,
+          "U": 0
+        }
+      },
+      "out_of_scope": 9
+    }
+  },
+  "empirical_wave": {
+    "group_warnings": {
+      "H01": 0,
+      "H02": 4,
+      "H03": 0,
+      "H04": 4,
+      "H05": 4,
+      "H06": 0,
+      "H07": 4,
+      "H08": 0,
+      "H09": 4,
+      "H10": 0,
+      "H11": 4,
+      "H12": 2
+    },
+    "groups": 48,
+    "flagged_groups": 26,
+    "faults_without_warning": {
+      "numerator": 1,
+      "denominator": 8,
+      "ratio": 0.125
+    },
+    "valid_with_warning": {
+      "numerator": 0,
+      "denominator": 4,
+      "ratio": 0.0
+    }
+  }
+}

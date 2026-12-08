@@ -1,0 +1,2988 @@
+[
+  {
+    "case": "H01",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H01_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H01",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H01_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H01",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "U",
+    "observations": 480,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H01_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H01",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "U",
+    "observations": 130,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H01_Nonnegative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H01",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H01_Maximum",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H01",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H01",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H01_TVD",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H02",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H02_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H02",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H02_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H02",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 9,
+    "first": {
+      "input": "H02.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "-1/4"
+    }
+  },
+  {
+    "case": "H02",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "R",
+    "observations": 480,
+    "failures": 44,
+    "first": {
+      "input": "H02.r00.probe",
+      "kind": "moment",
+      "expected": "1/8",
+      "actual": "-1/8"
+    }
+  },
+  {
+    "case": "H02",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H02.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "-27745286286732594926437/160951844526025198272512"
+    }
+  },
+  {
+    "case": "H02",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H02_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H02",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "U",
+    "observations": 130,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H02_Nonnegative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H02",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H02_Maximum",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H02",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H02",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H02_TVD",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H03",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H03_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H03",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H03_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H03",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "U",
+    "observations": 480,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H03_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H03",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "NA"
+  },
+  {
+    "case": "H03",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "NA"
+  },
+  {
+    "case": "H03",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H03",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "NA"
+  },
+  {
+    "case": "H04",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 84,
+    "first": {
+      "input": "H04.n3c1_4.probe",
+      "step": 1,
+      "initial": "1",
+      "actual": "33/32"
+    }
+  },
+  {
+    "case": "H04",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "R",
+    "observations": 288,
+    "failures": 258,
+    "first": {
+      "input": "H04.r00.probe",
+      "step": 1,
+      "initial": "1",
+      "actual": "129/128"
+    }
+  },
+  {
+    "case": "H04",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 12,
+    "first": {
+      "input": "H04.n32c4.wave1",
+      "step": 1,
+      "initial": "32",
+      "actual": "33"
+    }
+  },
+  {
+    "case": "H04",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H04_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H04",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 36,
+    "failures": 18,
+    "first": {
+      "input": "H04.n3c1_4.ones",
+      "step": 1,
+      "cell": 0,
+      "expected": "1",
+      "actual": "33/32"
+    }
+  },
+  {
+    "case": "H04",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "R",
+    "observations": 48,
+    "failures": 42,
+    "first": {
+      "input": "H04.r00.const",
+      "step": 1,
+      "cell": 0,
+      "expected": "11/4",
+      "actual": "1419/512"
+    }
+  },
+  {
+    "case": "H04",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H04_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H04",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "U",
+    "observations": 480,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H04_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H04",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "NA"
+  },
+  {
+    "case": "H04",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "NA"
+  },
+  {
+    "case": "H04",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H04",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "NA"
+  },
+  {
+    "case": "H05",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 36,
+    "first": {
+      "input": "H05.n3c1_4.probe",
+      "step": 1,
+      "initial": "1",
+      "actual": "3/4"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "R",
+    "observations": 288,
+    "failures": 194,
+    "first": {
+      "input": "H05.r00.u",
+      "step": 1,
+      "initial": "15",
+      "actual": "245/16"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 24,
+    "first": {
+      "input": "H05.n32c4.wave0",
+      "step": 1,
+      "initial": "0",
+      "actual": "53885492757/1099511627776"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H05_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H05",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H05_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H05",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 84,
+    "first": {
+      "input": "H05.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "0"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "R",
+    "observations": 480,
+    "failures": 205,
+    "first": {
+      "input": "H05.r00.u",
+      "kind": "pointwise",
+      "probe": "H05.r00.probe",
+      "cell": 0,
+      "expected": "35/16",
+      "actual": "5/2"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H05.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "-25707317539896817487883/321903689052050396545024"
+    }
+  },
+  {
+    "case": "H05",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H05_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H05",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "U",
+    "observations": 130,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H05_Nonnegative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H05",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H05_Maximum",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H05",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H05",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H05_TVD",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H06",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H06_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H06",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H06_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H06",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "U",
+    "observations": 480,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H06_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H06",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "U",
+    "observations": 130,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H06_Nonnegative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H06",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H06_Maximum",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H06",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H06",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H06_TVD",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H07",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H07_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H07",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H07_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H07",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 9,
+    "first": {
+      "input": "H07.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "1/8"
+    }
+  },
+  {
+    "case": "H07",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "R",
+    "observations": 480,
+    "failures": 44,
+    "first": {
+      "input": "H07.r00.probe",
+      "kind": "moment",
+      "expected": "1/8",
+      "actual": "1/16"
+    }
+  },
+  {
+    "case": "H07",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H07.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "-27745286286732594926437/643807378104100793090048"
+    }
+  },
+  {
+    "case": "H07",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H07_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H07",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "U",
+    "observations": 130,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H07_Nonnegative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H07",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H07_Maximum",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H07",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H07",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H07_TVD",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H08",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H08_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H08",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H08_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H08",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "U",
+    "observations": 480,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H08_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H08",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 100,
+    "failures": 36,
+    "first": {
+      "input": "H08.n3c1_4.probe",
+      "step": 1,
+      "cell": 1,
+      "value": "-1/16"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "R",
+    "observations": 130,
+    "failures": 38,
+    "first": {
+      "input": "H08.r00.probe",
+      "step": 1,
+      "cell": 3,
+      "value": "-7/192"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H08",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H08_Nonnegative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H08",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 38,
+    "first": {
+      "input": "H08.n3c1_4.probe",
+      "step": 1,
+      "initial": "[0,1]",
+      "actual": "[-1/16,7/8]"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "R",
+    "observations": 288,
+    "failures": 83,
+    "first": {
+      "input": "H08.r00.probe",
+      "step": 1,
+      "initial": "[0,1]",
+      "actual": "[-7/192,91/96]"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 12,
+    "first": {
+      "input": "H08.n32c4.wave0",
+      "step": 1,
+      "initial": "[-1094217178761/1099511627776,1094217178761/1099511627776]",
+      "actual": "[-2193690626589/2199023255552,2193690626589/2199023255552]"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H08_Maximum",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H08",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 4,
+    "first": {
+      "input": "H08.n5c1_4.block",
+      "step": 1,
+      "initial": "2",
+      "actual": "9/4"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "R",
+    "observations": 288,
+    "failures": 4,
+    "first": {
+      "input": "H08.r20.v",
+      "step": 1,
+      "initial": "11",
+      "actual": "377/32"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 12,
+    "first": {
+      "input": "H08.n32c4.wave0",
+      "step": 1,
+      "initial": "1094217178761/274877906944",
+      "actual": "2193690626589/549755813888"
+    }
+  },
+  {
+    "case": "H08",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H08_TVD",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H09",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H09_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H09",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H09_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H09",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 48,
+    "first": {
+      "input": "H09.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "5/32"
+    }
+  },
+  {
+    "case": "H09",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "R",
+    "observations": 480,
+    "failures": 196,
+    "first": {
+      "input": "H09.r00.probe",
+      "kind": "remote_impulse",
+      "cell": 6,
+      "value": "7/128"
+    }
+  },
+  {
+    "case": "H09",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H09.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "163273010343746707780209/2575229512416403172360192"
+    }
+  },
+  {
+    "case": "H09",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H09_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H09",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "U",
+    "observations": 130,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H09_Nonnegative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H09",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H09_Maximum",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H09",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H09",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H09_TVD",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H10",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H10_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H10",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H10_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H10",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "U",
+    "observations": 480,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H10_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H10",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "NA"
+  },
+  {
+    "case": "H10",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "NA"
+  },
+  {
+    "case": "H10",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "NA",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H10",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "NA"
+  },
+  {
+    "case": "H11",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 36,
+    "first": {
+      "input": "H11.n3c1_4.probe",
+      "step": 1,
+      "initial": "1",
+      "actual": "3/4"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "R",
+    "observations": 288,
+    "failures": 193,
+    "first": {
+      "input": "H11.r00.u",
+      "step": 1,
+      "initial": "15",
+      "actual": "485/32"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 24,
+    "first": {
+      "input": "H11.n32c4.wave0",
+      "step": 1,
+      "initial": "0",
+      "actual": "3335487215/34359738368"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H11_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H11",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H11_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H11",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 148,
+    "failures": 84,
+    "first": {
+      "input": "H11.n3c1_4.probe",
+      "kind": "moment",
+      "expected": "1/4",
+      "actual": "0"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "R",
+    "observations": 480,
+    "failures": 219,
+    "first": {
+      "input": "H11.r00.u",
+      "kind": "pointwise",
+      "probe": "H11.r00.probe",
+      "cell": 0,
+      "expected": "35/16",
+      "actual": "75/32"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 12,
+    "first": {
+      "input": "H11.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 2,
+      "residual": "-1591271130672405129585/10059490282876574892032"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H11_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H11",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "U",
+    "observations": 130,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H11_Nonnegative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H11",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H11_Maximum",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H11",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "R",
+    "observations": 124,
+    "failures": 2,
+    "first": {
+      "input": "H11.n5c1_1.pulse1",
+      "step": 1,
+      "initial": "2",
+      "actual": "4"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "R",
+    "observations": 288,
+    "failures": 13,
+    "first": {
+      "input": "H11.r01.v",
+      "step": 1,
+      "initial": "33/2",
+      "actual": "17"
+    }
+  },
+  {
+    "case": "H11",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H11",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H11_TVD",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H12",
+    "property": "Mass",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Mass",
+    "method": "random",
+    "verdict": "R",
+    "observations": 288,
+    "failures": 63,
+    "first": {
+      "input": "H12.r00.v",
+      "step": 1,
+      "initial": "-3/4",
+      "actual": "-1"
+    }
+  },
+  {
+    "case": "H12",
+    "property": "Mass",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 24,
+    "failures": 6,
+    "first": {
+      "input": "H12.n32c4.wave0",
+      "step": 32,
+      "initial": "0",
+      "actual": "48914479604535646137213344540455/20282409603651670423947251286016"
+    }
+  },
+  {
+    "case": "H12",
+    "property": "Mass",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H12_Mass",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H12",
+    "property": "Constant",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 36,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Constant",
+    "method": "random",
+    "verdict": "U",
+    "observations": 48,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Constant",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 0,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Constant",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H12_Constant",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H12",
+    "property": "Speed",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 148,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Speed",
+    "method": "random",
+    "verdict": "R",
+    "observations": 480,
+    "failures": 134,
+    "first": {
+      "input": "H12.r00.v",
+      "kind": "pointwise",
+      "probe": "H12.r00.probe",
+      "cell": 3,
+      "expected": "-5/2",
+      "actual": "-11/4"
+    }
+  },
+  {
+    "case": "H12",
+    "property": "Speed",
+    "method": "wave",
+    "verdict": "R",
+    "observations": 12,
+    "failures": 6,
+    "first": {
+      "input": "H12.n32c4.wave0",
+      "kind": "inconsistent_stencil",
+      "pivot_rows": [
+        0,
+        1
+      ],
+      "cell": 17,
+      "residual": "-52850098123/1099511627776"
+    }
+  },
+  {
+    "case": "H12",
+    "property": "Speed",
+    "method": "lean",
+    "verdict": "R",
+    "theorem": "Transport.Blind.cert_H12_Speed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H12",
+    "property": "Nonnegative",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 100,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Nonnegative",
+    "method": "random",
+    "verdict": "U",
+    "observations": 130,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Nonnegative",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 12,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Nonnegative",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H12_Nonnegative",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H12",
+    "property": "Maximum",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Maximum",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Maximum",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "Maximum",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H12_Maximum",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "case": "H12",
+    "property": "TVD",
+    "method": "fixed",
+    "verdict": "U",
+    "observations": 124,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "TVD",
+    "method": "random",
+    "verdict": "U",
+    "observations": 288,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "TVD",
+    "method": "wave",
+    "verdict": "U",
+    "observations": 24,
+    "failures": 0,
+    "first": null
+  },
+  {
+    "case": "H12",
+    "property": "TVD",
+    "method": "lean",
+    "verdict": "P",
+    "theorem": "Transport.Blind.cert_H12_TVD",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+]

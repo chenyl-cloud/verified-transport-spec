@@ -1,0 +1,10 @@
+[(Transport.Scheme.upwind, [(1 : Rat)/2, 0, (1 : Rat)/2], 1, (1 : Rat)/2),
+ (Transport.Scheme.laxFriedrichs, [(3 : Rat)/4, (1 : Rat)/4, 0], 1, (1 : Rat)/2),
+ (Transport.Scheme.laxWendroff, [(3 : Rat)/8, (-1 : Rat)/8, (3 : Rat)/4], 1, (1 : Rat)/2),
+ (Transport.Scheme.upwindReordered, [(1 : Rat)/2, 0, (1 : Rat)/2], 1, (1 : Rat)/2),
+ (Transport.Scheme.stalled, [0, 0, 1], 1, 0),
+ (Transport.Scheme.squared, [(1 : Rat)/4, 0, (3 : Rat)/4], 1, (1 : Rat)/4)]
+(2, (5 : Rat)/2)
+'Transport.Development.half_cell_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.Development.half_cell_displacements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.Development.lw_block_overshoots' depends on axioms: [propext, Classical.choice, Quot.sound]

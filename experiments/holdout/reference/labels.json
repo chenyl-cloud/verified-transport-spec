@@ -1,0 +1,134 @@
+{
+  "H01": {
+    "verdict": "P",
+    "properties": {
+      "Mass": "P",
+      "Constant": "P",
+      "Speed": "P",
+      "Nonnegative": "P",
+      "Maximum": "P",
+      "TVD": "P"
+    }
+  },
+  "H02": {
+    "verdict": "R",
+    "properties": {
+      "Mass": "P",
+      "Constant": "P",
+      "Speed": "R",
+      "Nonnegative": "P",
+      "Maximum": "P",
+      "TVD": "P"
+    }
+  },
+  "H03": {
+    "verdict": "P",
+    "properties": {
+      "Mass": "P",
+      "Constant": "P",
+      "Speed": "P",
+      "Nonnegative": "NA",
+      "Maximum": "NA",
+      "TVD": "NA"
+    }
+  },
+  "H04": {
+    "verdict": "R",
+    "properties": {
+      "Mass": "R",
+      "Constant": "R",
+      "Speed": "P",
+      "Nonnegative": "NA",
+      "Maximum": "NA",
+      "TVD": "NA"
+    }
+  },
+  "H05": {
+    "verdict": "R",
+    "properties": {
+      "Mass": "R",
+      "Constant": "P",
+      "Speed": "R",
+      "Nonnegative": "P",
+      "Maximum": "P",
+      "TVD": "P"
+    }
+  },
+  "H06": {
+    "verdict": "P",
+    "properties": {
+      "Mass": "P",
+      "Constant": "P",
+      "Speed": "P",
+      "Nonnegative": "P",
+      "Maximum": "P",
+      "TVD": "P"
+    }
+  },
+  "H07": {
+    "verdict": "R",
+    "properties": {
+      "Mass": "P",
+      "Constant": "P",
+      "Speed": "R",
+      "Nonnegative": "P",
+      "Maximum": "P",
+      "TVD": "P"
+    }
+  },
+  "H08": {
+    "verdict": "R",
+    "properties": {
+      "Mass": "P",
+      "Constant": "P",
+      "Speed": "P",
+      "Nonnegative": "R",
+      "Maximum": "R",
+      "TVD": "R"
+    }
+  },
+  "H09": {
+    "verdict": "R",
+    "properties": {
+      "Mass": "P",
+      "Constant": "P",
+      "Speed": "R",
+      "Nonnegative": "P",
+      "Maximum": "P",
+      "TVD": "P"
+    }
+  },
+  "H10": {
+    "verdict": "P",
+    "properties": {
+      "Mass": "P",
+      "Constant": "P",
+      "Speed": "P",
+      "Nonnegative": "NA",
+      "Maximum": "NA",
+      "TVD": "NA"
+    }
+  },
+  "H11": {
+    "verdict": "R",
+    "properties": {
+      "Mass": "R",
+      "Constant": "P",
+      "Speed": "R",
+      "Nonnegative": "P",
+      "Maximum": "P",
+      "TVD": "R"
+    }
+  },
+  "H12": {
+    "verdict": "R",
+    "properties": {
+      "Mass": "R",
+      "Constant": "P",
+      "Speed": "R",
+      "Nonnegative": "P",
+      "Maximum": "P",
+      "TVD": "P"
+    }
+  }
+}

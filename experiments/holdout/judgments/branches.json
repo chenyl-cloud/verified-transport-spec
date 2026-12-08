@@ -1,0 +1,98 @@
+[
+  {
+    "case": "H01",
+    "fixed": "U",
+    "random": "U",
+    "wave": "U",
+    "lean": "P",
+    "ordinary": "U"
+  },
+  {
+    "case": "H02",
+    "fixed": "R",
+    "random": "R",
+    "wave": "R",
+    "lean": "R",
+    "ordinary": "R"
+  },
+  {
+    "case": "H03",
+    "fixed": "U",
+    "random": "U",
+    "wave": "U",
+    "lean": "P",
+    "ordinary": "U"
+  },
+  {
+    "case": "H04",
+    "fixed": "R",
+    "random": "R",
+    "wave": "R",
+    "lean": "R",
+    "ordinary": "R"
+  },
+  {
+    "case": "H05",
+    "fixed": "R",
+    "random": "R",
+    "wave": "R",
+    "lean": "R",
+    "ordinary": "R"
+  },
+  {
+    "case": "H06",
+    "fixed": "U",
+    "random": "U",
+    "wave": "U",
+    "lean": "P",
+    "ordinary": "U"
+  },
+  {
+    "case": "H07",
+    "fixed": "R",
+    "random": "R",
+    "wave": "R",
+    "lean": "R",
+    "ordinary": "R"
+  },
+  {
+    "case": "H08",
+    "fixed": "R",
+    "random": "R",
+    "wave": "R",
+    "lean": "R",
+    "ordinary": "R"
+  },
+  {
+    "case": "H09",
+    "fixed": "R",
+    "random": "R",
+    "wave": "R",
+    "lean": "R",
+    "ordinary": "R"
+  },
+  {
+    "case": "H10",
+    "fixed": "U",
+    "random": "U",
+    "wave": "U",
+    "lean": "P",
+    "ordinary": "U"
+  },
+  {
+    "case": "H11",
+    "fixed": "R",
+    "random": "R",
+    "wave": "R",
+    "lean": "R",
+    "ordinary": "R"
+  },
+  {
+    "case": "H12",
+    "fixed": "U",
+    "random": "R",
+    "wave": "R",
+    "lean": "R",
+    "ordinary": "R"
+  }
+]

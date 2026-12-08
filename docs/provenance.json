@@ -1,0 +1,23 @@
+{
+  "artifact_version": "1.0.2",
+  "baseline": {
+    "version": "1.0.0",
+    "revision": "2e17c0f0b6805a5152ac76d1c18d69dad19c3094",
+    "repository_tree": "27614df37ed026a7f3f12943c0512ebb3b909c6d",
+    "archive_manifest_sha256": "782e4fbc52d12b0ac1c238e1b41a30aebf9f29493d84241c76fa723a6f47bd3f"
+  },
+  "study_archive": {
+    "judgments_revision": "35ae9d958108cd558fef7357611baa592c4ff9b2",
+    "scoring_revision": "98afe5f4b7fcc3fc7d536d92bd02eb8fe55f492c",
+    "judgments_manifest_sha256": "1c8f661a0ad6e03c1a0c3620f87f701fd095ee3ce755690cbdd475125ac0bb72",
+    "reference_document_sha256": "7fc0525392d5c670d963781c5b51dfbd97bc821c52a499b63c47cbf4c7fd9c99"
+  },
+  "environment": {
+    "lean_version": "4.19.0",
+    "lean_revision": "6caaee842e9495688c1567e78c0e68dbb96942aa",
+    "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "python_version": "3.10.12",
+    "platform": "Ubuntu 22.04 x86-64",
+    "lean_threads": 4
+  }
+}

@@ -1,0 +1,78 @@
+Transport.Scheme.laxFriedrichs.sizeOf_spec <- Transport.Scheme, Transport.Scheme._sizeOf_inst, Transport.Scheme.laxFriedrichs
+Transport.Scheme.laxWendroff.sizeOf_spec <- Transport.Scheme, Transport.Scheme._sizeOf_inst, Transport.Scheme.laxWendroff
+Transport.Scheme.ofNat_toCtorIdx <- Transport.Scheme, Transport.Scheme.casesOn, Transport.Scheme.laxFriedrichs, Transport.Scheme.laxWendroff, Transport.Scheme.ofNat, Transport.Scheme.squared, Transport.Scheme.stalled, Transport.Scheme.toCtorIdx, Transport.Scheme.upwind, Transport.Scheme.upwindReordered
+Transport.Scheme.squared.sizeOf_spec <- Transport.Scheme, Transport.Scheme._sizeOf_inst, Transport.Scheme.squared
+Transport.Scheme.stalled.sizeOf_spec <- Transport.Scheme, Transport.Scheme._sizeOf_inst, Transport.Scheme.stalled
+Transport.Scheme.upwind.sizeOf_spec <- Transport.Scheme, Transport.Scheme._sizeOf_inst, Transport.Scheme.upwind
+Transport.Scheme.upwindReordered.sizeOf_spec <- Transport.Scheme, Transport.Scheme._sizeOf_inst, Transport.Scheme.upwindReordered
+Transport.Stencil.Nonnegative.eq_1 <- Transport.Stencil, Transport.Stencil.Nonnegative, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.plus
+Transport.Stencil.apply.eq_1 <- Transport.State, Transport.Stencil, Transport.Stencil.apply, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.plus
+Transport.Stencil.mk.inj <- Transport.Stencil, Transport.Stencil.mk, Transport.Stencil.noConfusion
+Transport.Stencil.mk.injEq <- Transport.Stencil, Transport.Stencil.mk, Transport.Stencil.noConfusion
+Transport.Stencil.mk.sizeOf_spec <- Transport.Stencil, Transport.Stencil._sizeOf_inst, Transport.Stencil.mk
+Transport.Stencil.m₀.eq_1 <- Transport.Stencil, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.m₀, Transport.Stencil.plus
+Transport.Stencil.m₁.eq_1 <- Transport.Stencil, Transport.Stencil.minus, Transport.Stencil.m₁, Transport.Stencil.plus
+Transport.coefficients.eq_1 <- Transport.Scheme.upwind, Transport.Stencil, Transport.Stencil.mk, Transport.coefficients
+Transport.coefficients.eq_2 <- Transport.Scheme.upwindReordered, Transport.Stencil, Transport.Stencil.mk, Transport.coefficients
+Transport.coefficients.eq_3 <- Transport.Scheme.laxFriedrichs, Transport.Stencil, Transport.Stencil.mk, Transport.coefficients
+Transport.coefficients.eq_4 <- Transport.Scheme.laxWendroff, Transport.Stencil, Transport.Stencil.mk, Transport.coefficients
+Transport.coefficients.eq_5 <- Transport.Scheme.stalled, Transport.Stencil, Transport.Stencil.mk, Transport.coefficients
+Transport.coefficients.eq_6 <- Transport.Scheme.squared, Transport.Stencil, Transport.Stencil.mk, Transport.coefficients
+Transport.coefficients_nonnegative_iff <- Transport.Scheme, Transport.Scheme.casesOn, Transport.Scheme.laxFriedrichs, Transport.Scheme.laxWendroff, Transport.Scheme.noConfusion, Transport.Scheme.squared, Transport.Scheme.stalled, Transport.Scheme.upwind, Transport.Scheme.upwindReordered, Transport.Stencil.Nonnegative, Transport.coefficients, Transport.coefficients_nonnegative_iff._proof_1
+Transport.constant_formula <- Transport.Represents, Transport.State, Transport.Stencil, Transport.Stencil.apply, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.m₀, Transport.Stencil.plus
+Transport.displacement.eq_1 <- Transport.State, Transport.displacement, Transport.pulse
+Transport.displacement_eq_m₁ <- Transport.Represents, Transport.State, Transport.Stencil, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.m₁, Transport.Stencil.plus, Transport.displacement, Transport.impulse_coefficients, Transport.pulse
+Transport.distinct_neighbours <- Transport.distinct_neighbours._proof_1, Transport.distinct_neighbours._proof_2
+Transport.first_moment <- Transport.Scheme, Transport.Scheme.casesOn, Transport.Scheme.laxFriedrichs, Transport.Scheme.laxWendroff, Transport.Scheme.squared, Transport.Scheme.stalled, Transport.Scheme.upwind, Transport.Scheme.upwindReordered, Transport.Stencil.m₁, Transport.coefficients, Transport.measuredShift
+Transport.impulse_coefficients <- Transport.Represents, Transport.State, Transport.Stencil, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.plus, Transport.distinct_neighbours, Transport.impulse_formula, Transport.pulse
+Transport.impulse_formula <- Transport.Represents, Transport.State, Transport.Stencil, Transport.Stencil.apply, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.plus, Transport.impulse_formula._proof_1, Transport.impulse_formula._proof_2, Transport.pulse
+Transport.mass.eq_1 <- Transport.State, Transport.mass
+Transport.mass_formula <- Transport.Represents, Transport.State, Transport.Stencil, Transport.Stencil.apply, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.m₀, Transport.Stencil.plus, Transport.mass, Transport.mass_formula._proof_1, Transport.sum_shift
+Transport.maximum_of_convex <- Transport.MaximumPrinciple, Transport.Represents, Transport.State, Transport.Stencil, Transport.Stencil.Nonnegative, Transport.Stencil.apply, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.m₀, Transport.Stencil.plus, Transport.constant_formula
+Transport.measuredShift.eq_1 <- Transport.Scheme.stalled, Transport.measuredShift
+Transport.measuredShift.eq_2 <- Transport.Scheme.squared, Transport.measuredShift
+Transport.measuredShift.eq_3 <- Transport.Scheme, Transport.Scheme.squared, Transport.Scheme.stalled, Transport.measuredShift, Transport.measuredShift.match_1
+Transport.preservesNonnegative_iff <- Transport.PreservesNonnegative, Transport.Represents, Transport.State, Transport.Stencil, Transport.Stencil.Nonnegative, Transport.Stencil.apply, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.plus, Transport.impulse_coefficients, Transport.pulse
+Transport.pulse.eq_1 <- Transport.pulse
+Transport.reordered_eq <- Transport.Scheme.upwind, Transport.Scheme.upwindReordered, Transport.State, Transport.Stencil.apply, Transport.coefficients, Transport.update, Transport.update_represents
+Transport.sourceIndex.eq_1 <- Transport.sourceIndex
+Transport.sourceIndex_eq <- Transport.sourceIndex
+Transport.sum_shift <- Transport.State, Transport.shiftPerm
+Transport.tvd_of_convex <- Transport.Represents, Transport.State, Transport.Stencil, Transport.Stencil.Nonnegative, Transport.Stencil.apply, Transport.Stencil.centre, Transport.Stencil.minus, Transport.Stencil.m₀, Transport.Stencil.plus, Transport.TVD, Transport.mass, Transport.mass_formula, Transport.variation
+Transport.update.eq_1 <- Transport.Scheme.upwind, Transport.State, Transport.sourceIndex, Transport.update
+Transport.update.eq_2 <- Transport.Scheme.laxFriedrichs, Transport.State, Transport.sourceIndex, Transport.update
+Transport.update.eq_3 <- Transport.Scheme.laxWendroff, Transport.State, Transport.sourceIndex, Transport.update
+Transport.update.eq_4 <- Transport.Scheme.upwindReordered, Transport.State, Transport.sourceIndex, Transport.update
+Transport.update.eq_5 <- Transport.Scheme.stalled, Transport.State, Transport.update
+Transport.update.eq_6 <- Transport.Scheme.squared, Transport.State, Transport.sourceIndex, Transport.update
+Transport.update_constant <- Transport.Scheme, Transport.Stencil.m₀, Transport.coefficients, Transport.constant_formula, Transport.update, Transport.update_represents, Transport.zeroth_moment
+Transport.update_displacement <- Transport.Scheme, Transport.Stencil.m₁, Transport.coefficients, Transport.displacement, Transport.displacement_eq_m₁, Transport.first_moment, Transport.measuredShift, Transport.update, Transport.update_represents
+Transport.update_mass <- Transport.Scheme, Transport.State, Transport.Stencil.m₀, Transport.coefficients, Transport.mass, Transport.mass_formula, Transport.update, Transport.update_represents, Transport.zeroth_moment
+Transport.update_maximum <- Transport.MaximumPrinciple, Transport.Scheme, Transport.Stencil.Nonnegative, Transport.coefficients, Transport.maximum_of_convex, Transport.update, Transport.update_represents, Transport.zeroth_moment
+Transport.update_nonnegative_iff <- Transport.PreservesNonnegative, Transport.Scheme, Transport.Stencil.Nonnegative, Transport.coefficients, Transport.preservesNonnegative_iff, Transport.update, Transport.update_represents
+Transport.update_represents <- Transport.Represents, Transport.Scheme, Transport.Scheme.casesOn, Transport.Scheme.laxFriedrichs, Transport.Scheme.laxWendroff, Transport.Scheme.squared, Transport.Scheme.stalled, Transport.Scheme.upwind, Transport.Scheme.upwindReordered, Transport.State, Transport.Stencil.apply, Transport.coefficients, Transport.sourceIndex, Transport.sourceIndex_eq, Transport.update
+Transport.update_tvd <- Transport.Scheme, Transport.Stencil.Nonnegative, Transport.TVD, Transport.coefficients, Transport.tvd_of_convex, Transport.update, Transport.update_represents, Transport.zeroth_moment
+Transport.zeroth_moment <- Transport.Scheme, Transport.Scheme.casesOn, Transport.Scheme.laxFriedrichs, Transport.Scheme.laxWendroff, Transport.Scheme.squared, Transport.Scheme.stalled, Transport.Scheme.upwind, Transport.Scheme.upwindReordered, Transport.Stencil.m₀, Transport.coefficients
+'Transport.sourceIndex_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.shiftPerm' depends on axioms: [propext, Quot.sound]
+'Transport.sum_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.update_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.reordered_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.mass_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.constant_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.zeroth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.update_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.update_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.distinct_neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.impulse_formula' depends on axioms: [propext, Quot.sound]
+'Transport.impulse_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.displacement_eq_m₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.update_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.preservesNonnegative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.coefficients_nonnegative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.update_nonnegative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.maximum_of_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.update_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.tvd_of_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.update_tvd' depends on axioms: [propext, Classical.choice, Quot.sound]

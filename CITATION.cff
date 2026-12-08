@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the version used."
+title: "Verified Transport Specification"
+type: software
+authors:
+  - name: "Verified Transport Specification contributors"
+version: "1.0.2"
+date-released: "2026-12-08"
+repository-code: "https://github.com/chenyl-cloud/verified-transport-spec"
+url: "https://github.com/chenyl-cloud/verified-transport-spec/releases/tag/v1.0.2"
+license: MIT
+abstract: "Lean 4 specifications and a reproducible holdout evaluation for one-dimensional periodic advection."
+keywords:
+  - Lean 4
+  - formal verification
+  - numerical advection
+  - reproducible research
+contact:
+  - name: "chenyl-cloud"
+    website: "https://github.com/chenyl-cloud"
